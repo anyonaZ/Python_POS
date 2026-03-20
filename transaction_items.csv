@@ -1,0 +1,7 @@
+receipt_number,transaction_id,timestamp,cashier,category,product,variant,note,unit_price,quantity,line_total
+RCP-00031,4DD87DBF,2026-03-17 10:27:47,Dorcas,Cocktails,Beef In,Regular,Test run,250.00,1,250.00
+RCP-00032,245D3A79,2026-03-17 15:23:32,Dorcas,Shots,Vodka,Coconut,,100.00,3,300.00
+RCP-00033,52E4B2C2,2026-03-17 15:24:07,Dorcas,Cocktails,GnZ,Regular,,200.00,2,400.00
+RCP-00034,2BDAA81A,2026-03-17 15:24:17,Dorcas,Cocktails,GnZ,Regular,,200.00,2,400.00
+RCP-00035,E9F904C4,2026-03-17 15:24:49,Dorcas,Tea,Kenyan Tea,Regular,,100.00,2,200.00
+RCP-00036,68743E95,2026-03-17 15:25:16,Dorcas,Tea,Kenyan Tea,Regular,,100.00,2,200.00

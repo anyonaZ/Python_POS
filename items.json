@@ -1,0 +1,95 @@
+[
+    {
+        "category": "Cocktails",
+        "product": "Pink Lady",
+        "variants": [
+            {"name": "Regular", "price": 350.00}
+
+        ]
+    },
+    {
+        "category": "Cocktails",
+        "product": "Ms Steak",
+        "variants": [
+            {"name": "Regular", "price": 250.00}
+        ]
+    },
+    {
+        "category": "Cocktails",
+        "product": "Wheezee",
+        "variants": [
+            {"name": "Regular", "price": 500.00}
+        ]
+    },
+    {
+        "category": "Cocktails",
+        "product": "Beef In",
+        "variants": [
+            {"name": "Regular", "price": 250.00}
+        ]
+    },
+    {
+        "category": "Cocktails",
+        "product": "GnZ",
+        "variants": [
+            {"name": "Regular", "price": 200.00}
+        ]
+    },
+    {
+        "category": "Shots",
+        "product": "Vodka",
+        "variants": [
+            {"name": "Coconut", "price": 100.00}
+        ]
+    },
+    {
+        "category": "Mzinga",
+        "product": "Morgan",
+        "variants": [
+            {"name": "Coconut", "price": 1700.00}
+        ]
+    },
+    {
+        "category": "Coffee",
+        "product": "Americano",
+        "variants": [
+            {"name": "Regular", "price": 150.00}
+        ]
+    },
+    {
+        "category": "Coffee",
+        "product": "Cuppuccino",
+        "variants": [
+            {"name": "Regular", "price": 200.00}
+        ]
+    },
+    {
+        "category": "Coffee",
+        "product": "Whiskey & Espresso",
+        "variants": [
+            {"name": "Regular", "price": 350.00}
+        ]
+    },
+    {
+        "category": "Coffee",
+        "product": "Mocha",
+        "variants": [
+            {"name": "Regular", "price": 250.00}
+        ]
+    },
+    {
+        "category": "Tea",
+        "product": "Kenyan Tea",
+        "variants": [
+            {"name": "Regular", "price": 100.00}
+        ]
+    },
+    {
+        "category": "Dawa",
+        "product": "Dawa",
+        "variants": [
+            {"name": "Regular", "price": 200.00}
+        ]
+    }
+    
+]
